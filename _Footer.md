@@ -1,0 +1,1 @@
+ O jogo será um jogo de zumbis, com elementos de survival horror, que se passa em um prédio de uma empresa. O jogador deverá sobreviver vários andares com vários desafios, como diferentes tipos de inimigos, com seu objetivo final sendo chegar no térreo do prédio e escapar.
